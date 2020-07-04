@@ -34,7 +34,7 @@
 ![09.png](https://raw.githubusercontent.com/hermesesus/XSN-tutorials/master/macOS/09.png)
 ![10.png](https://raw.githubusercontent.com/hermesesus/XSN-tutorials/master/macOS/10.png)
 
-## 3. Launch XSNCore wallet
+## 3. Launch XSN Core wallet
 * In `Downloads` folder, open the downloaded archive of the XSN Core wallet to "unzip" it
 
 ![11.png](https://raw.githubusercontent.com/hermesesus/XSN-tutorials/master/macOS/11.png)
