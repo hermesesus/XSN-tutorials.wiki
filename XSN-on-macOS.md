@@ -1,0 +1,1 @@
+# How to set up Stakenet XSN Core wallet on macOS
