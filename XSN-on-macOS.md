@@ -33,3 +33,40 @@
 ![08.png](https://raw.githubusercontent.com/hermesesus/XSN-tutorials/master/macOS/08.png)
 ![09.png](https://raw.githubusercontent.com/hermesesus/XSN-tutorials/master/macOS/09.png)
 ![10.png](https://raw.githubusercontent.com/hermesesus/XSN-tutorials/master/macOS/10.png)
+
+## 3. Launch XSNCore wallet
+* In `Downloads` folder, open the downloaded archive of the XSN Core wallet to "unzip" it
+
+![11.png](https://raw.githubusercontent.com/hermesesus/XSN-tutorials/master/macOS/11.png)
+
+* In the newly "unzipped" folder, go to `bin`, then open `xsn-qt`
+
+![12.png](https://raw.githubusercontent.com/hermesesus/XSN-tutorials/master/macOS/12.png)
+
+* If you are asked to confirm the launch of the program, simply accept 
+
+![13.png](https://raw.githubusercontent.com/hermesesus/XSN-tutorials/master/macOS/13.png)
+![14.png](https://raw.githubusercontent.com/hermesesus/XSN-tutorials/master/macOS/14.png)
+
+* The XSN Core wallet is now open!
+
+> A terminal will be open alongside the wallet, that's normal.
+>
+> The synchronisation of the wallet will take a few hours, even with the bootstrap.
+
+![15.png](https://raw.githubusercontent.com/hermesesus/XSN-tutorials/master/macOS/15.png)
+
+
+> Note: if you need to back up your `wallet.dat` or edit `masternode.conf`, you will find these files inside the `XSNCore` folder (in `Application Support`)
+
+![16.png](https://raw.githubusercontent.com/hermesesus/XSN-tutorials/master/macOS/16.png)
+
+
+## How to enable `Coin Control` and `Masternode Tab`
+* Click on `xsn-qt` > `Preferences...`
+* In `Wallet` tab, tick the boxes in front of `Enable coin control features` and `Show Masternodes Tab`
+* Click on `OK`
+* Restart the wallet to activate the changes
+
+![17.png](https://raw.githubusercontent.com/hermesesus/XSN-tutorials/master/macOS/17.png)
+![18.png](https://raw.githubusercontent.com/hermesesus/XSN-tutorials/master/macOS/18.png)
