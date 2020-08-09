@@ -1,4 +1,4 @@
-# How to build Stakenet XSN Core wallet on Linux
+# How to build Stakenet XSN Core wallet on Ubuntu  & Debian
 
 `Tested on Ubuntu 20.04 LTS`
 
