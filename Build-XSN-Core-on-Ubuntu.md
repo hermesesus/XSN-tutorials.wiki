@@ -2,7 +2,7 @@
 
 `Tested on Ubuntu 20.04 LTS`
 
-## Install the required packages
+## Install the required dependencies
 ```
 sudo apt update && sudo apt full-upgrade -y
 ```
