@@ -12,6 +12,8 @@ sudo apt install git unzip build-essential libtool autotools-dev automake pkg-co
 
 ## Get Berkeley DB 4.8
 ```
+cd
+
 git clone https://github.com/bitcoin/bitcoin.git
 
 cd ~/bitcoin/
@@ -21,6 +23,8 @@ cd ~/bitcoin/
 
 ## Build XSN Core wallet
 ```
+cd
+
 git clone https://github.com/X9Developers/XSN.git
 
 cd ~/XSN/
